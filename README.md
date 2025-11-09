@@ -23,7 +23,7 @@ The application features:
 ## Requirements
 
 - Java 17 or higher
-- Maven 3.6 or higher
+- **No Maven installation required!** - This project includes Maven Wrapper
 
 ## Installation
 
@@ -33,14 +33,33 @@ git clone <repository-url>
 cd FolderForge
 ```
 
-2. Build the project:
+2. Build the project using Maven Wrapper:
+
+**On Windows:**
+```cmd
+mvnw.cmd clean install
+```
+
+**On Linux/Mac:**
 ```bash
-mvn clean install
+./mvnw clean install
 ```
 
 ## Running the Application
 
-### Using Maven:
+### Using Maven Wrapper (Recommended - No Maven Installation Required):
+
+**On Windows:**
+```cmd
+mvnw.cmd javafx:run
+```
+
+**On Linux/Mac:**
+```bash
+./mvnw javafx:run
+```
+
+### Using Maven (If you have Maven installed):
 ```bash
 mvn javafx:run
 ```
@@ -104,11 +123,26 @@ FolderForge/
 
 To create a standalone executable JAR:
 
+**On Windows:**
+```cmd
+mvnw.cmd clean package
+```
+
+**On Linux/Mac:**
+```bash
+./mvnw clean package
+```
+
+**Or with Maven (if installed):**
 ```bash
 mvn clean package
 ```
 
 The executable JAR will be created in `target/FolderForge-1.0.0.jar`
+
+## What is Maven Wrapper?
+
+Maven Wrapper is a script that automatically downloads and uses the correct Maven version for this project. You don't need to install Maven on your system - just run the wrapper scripts (`mvnw` or `mvnw.cmd`) and it will handle everything for you!
 
 ## License
 

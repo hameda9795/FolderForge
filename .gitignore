@@ -33,6 +33,7 @@ release.properties
 dependency-reduced-pom.xml
 buildNumber.properties
 .mvn/timing.properties
+# Maven Wrapper jar will be downloaded automatically by wrapper scripts
 .mvn/wrapper/maven-wrapper.jar
 
 # Gradle
